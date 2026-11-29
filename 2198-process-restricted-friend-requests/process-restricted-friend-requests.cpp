@@ -1,10 +1,9 @@
-// Union-find template
+
 class UnionFind {
 public:
     vector<int> parent;
     vector<int> size;
     int n;
-    // Current number of connected components
     int setCount;
 
 public:
