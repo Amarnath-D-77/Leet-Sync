@@ -17,7 +17,7 @@ public:
         long long ac=lcm(a,c);
         long long abc=lcm(ab,c);
         long long low=1;
-        long long high=2000000000LL;
+        long long high=2000000000;
         while(low<high){
             long long mid=low+(high-low)/2;
             long long cnt=(mid/a)+(mid/b)+(mid/c)-(mid/ab)-(mid/ac)-(mid/bc)+(mid/abc);
