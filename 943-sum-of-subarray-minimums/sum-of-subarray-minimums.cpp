@@ -1,7 +1,6 @@
 class Solution {
 public:
     int sumSubarrayMins(vector<int>&arr){
-        int MOD=1e9+7;
         int n=arr.size();
         stack<int>st;
         vector<int>L(n,-1);
@@ -16,8 +15,8 @@ public:
             st.push(i);
         }
         while(!st.empty()){
-            st.pop();
-        }
+                st.pop();
+            }
         for(int i=n-1;i>=0;i--){
             while(!st.empty() && arr[st.top()]>=arr[i]){
                 st.pop();
@@ -27,12 +26,12 @@ public:
             }
             st.push(i);
         }
-        int ans=0;
+        int ans=0,MOD=1e9+7;
         for(int i=0;i<n;i++){
             int a=i-L[i];
             int b=R[i]-i;
             ans=(ans+1LL*arr[i]*a%MOD*b%MOD)%MOD;
         }
-       return ans;
+        return ans;
     }
 };
