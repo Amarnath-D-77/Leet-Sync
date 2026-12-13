@@ -16,7 +16,9 @@ public:
             int cur_node=pq.top().second;
             int cur_dist=pq.top().first;
             pq.pop();
-           
+            if(cur_dist>dist[cur_node]){
+                continue;
+            }
             for(auto x:adj[cur_node]){
                 int to_weight=x.second;
                 int adj_node=x.first;
