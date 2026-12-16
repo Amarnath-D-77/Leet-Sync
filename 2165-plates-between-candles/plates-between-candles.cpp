@@ -28,7 +28,6 @@ public:
                 }
                 int curp=pref[bound2+1]-pref[bound1];
                 int cura=bound2-bound1+1-curp;
-                cout<<bound1<<"-"<<bound2<<":"<<cura<<endl;
                 ans.push_back(cura);
             }
             else{
