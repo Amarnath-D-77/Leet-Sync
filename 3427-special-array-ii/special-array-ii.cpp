@@ -27,10 +27,6 @@ public:
                 }
             }
         }
-        for(auto x:ch){
-            cout<<x<<" ";
-        }
-        cout<<endl;
         vector<int>idx;
         for(int i=0;i<ch.size();i++){
             if(!ch[i]){
@@ -46,7 +42,7 @@ public:
                 ans.push_back(true);
             }
             else{
-                if(*it<=end){
+                if(*it>st && *it<=end){
                     ans.push_back(false);
                 }
                 else{
